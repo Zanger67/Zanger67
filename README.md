@@ -1,6 +1,8 @@
 # Allô! I'm Anthony! 👋
 
-I'm Anthony, a Master in Computer Science graduate at <a href="https://mmm.gatech.edu" target="_blank">Georgia Tech</a> and an AI researcher focusing on safety, interpretability, and observability. Please don't hesitate to reach out, even if we've never met — I love learning about the experiences of others, hearing of new opportunities, helping others in their journey, and being surrounded by the context and knowledge I've yet to know. Beyond research, I'm endlessly curious about how things work from the top down and about investigating the discoveries we've yet to uncover. In my free time, you'll usually find me climbing trees and making bouquets.
+I work on fun problems at Applied Intuition. Previously, I did research at Redwood Research and Georgia Tech’s Human-Centered AI Lab. I’m curious about how agents behave in groups, how organisations govern themselves, and how we can detect sabotage in AI systems.
+
+In my free time, you’ll find me disappearing into tree canopies, tending to my plants, or making bouquets. Feel free to reach out, even if we’ve never met. I love hearing what other people are working on and swapping perspectives.
 
 See my website for more!
 
