@@ -1,8 +1,10 @@
 # Allô! I'm Anthony! 👋
 
-I work on fun problems at Applied Intuition. Previously, I did research at Redwood Research and Georgia Tech’s Human-Centered AI Lab. I’m curious about how agents behave in groups, how organisations govern themselves, and how we can detect sabotage in AI systems.
+I work on fun problems at <a href="https://www.appliedintuition.com/" target="_blank">Applied Intuition</a>. Previously, I did research at <a href="https://www.redwoodresearch.org/" target="_blank">Redwood Research</a> and Georgia Tech’s <a href="https://eilab.gatech.edu/" target="_blank">Human-Centered AI Lab</a>.
 
-In my free time, you’ll find me disappearing into tree canopies, tending to my plants, or making bouquets. Feel free to reach out, even if we’ve never met. I love hearing what other people are working on and swapping perspectives.
+I find joy investigating curiosities of the world, the discoveries that we've yet to uncover. I love being aware that I'm surrounded by knowledge I don't yet know — knowledge that I, we, have yet to learn. Some of these areas include agent-based social simulations, organisational theory, governance, and AI control/sabotage detection.
+
+In my free time, you’ll find me disappearing into tree canopies, tending to my plants, or making bouquets. Feel free to <a href="https://zang.dev/contact" target="_blank">reach out</a>, even if we’ve never met. I love hearing what other people are working on and swapping perspectives.
 
 See my website for more!
 
